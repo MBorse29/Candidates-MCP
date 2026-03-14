@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "CAND-001",
+    "personalInfo": {
+      "firstName": "Anika",
+      "lastName": "Sharma",
+      "email": "anika.sharma@email.com",
+      "phone": "+91-9876543210",
+      "dateOfBirth": "1992-04-15",
+      "gender": "Female",
+      "nationality": "Indian",
+      "address": {
+        "street": "42 MG Road",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "country": "India",
+        "zipCode": "560001"
+      },
+      "linkedIn": "https://linkedin.com/in/anikasharma",
+      "portfolio": "https://anikasharma.dev"
+    },
+    "professionalSummary": "Full-stack developer with 6 years of experience building scalable web applications and microservices.",
+    "currentStatus": "Open to Opportunities",
+    "expectedSalary": {
+      "amount": 2800000,
+      "currency": "INR",
+      "period": "annual"
+    },
+    "noticePeriod": "30 days",
+    "skills": {
+      "primary": ["React", "Node.js", "TypeScript", "PostgreSQL"],
+      "secondary": ["Docker", "AWS", "Redis", "GraphQL"],
+      "tools": ["VS Code", "Git", "Jira", "Figma"],
+      "languages": ["JavaScript", "TypeScript", "Python", "SQL"]
+    },
+    "experience": [
+      {
+        "company": "TechNova Solutions",
+        "role": "Senior Software Engineer",
+        "department": "Engineering",
+        "type": "Full-time",
+        "startDate": "2021-06-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Bangalore", "remote": false },
+        "responsibilities": [
+          "Led a team of 5 engineers to build a real-time analytics dashboard",
+          "Designed and implemented REST and GraphQL APIs serving 10K+ requests/min",
+          "Mentored junior developers through code reviews and pair programming"
+        ],
+        "achievements": [
+          "Reduced API response time by 40% through caching strategies",
+          "Delivered a major product release 2 weeks ahead of schedule"
+        ]
+      },
+      {
+        "company": "WebCraft Inc.",
+        "role": "Software Engineer",
+        "department": "Product",
+        "type": "Full-time",
+        "startDate": "2018-08-15",
+        "endDate": "2021-05-28",
+        "current": false,
+        "location": { "city": "Pune", "remote": false },
+        "responsibilities": [
+          "Built reusable React component library used across 4 products",
+          "Integrated third-party payment gateways"
+        ],
+        "achievements": [
+          "Improved test coverage from 45% to 85%"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "National Institute of Technology, Surathkal",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "startYear": 2010,
+        "endYear": 2014,
+        "grade": { "value": 8.7, "scale": "CGPA/10" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services",
+        "dateIssued": "2023-03-10",
+        "expiryDate": "2026-03-10",
+        "credentialId": "AWS-SAA-78234"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Real-Time Collaboration Tool",
+        "description": "Built a Google Docs-like editor using WebSockets and CRDTs",
+        "techStack": ["React", "Node.js", "WebSocket", "MongoDB"],
+        "url": "https://github.com/anikasharma/collab-editor"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time"],
+      "workMode": ["Hybrid", "Remote"],
+      "preferredLocations": ["Bangalore", "Remote"],
+      "industries": ["SaaS", "FinTech"],
+      "willingToRelocate": false
+    },
+    "ratings": {
+      "technicalScreening": 8.5,
+      "communicationSkills": 9.0,
+      "cultureFit": 8.0,
+      "overallScore": 8.5
+    },
+    "tags": ["senior", "full-stack", "team-lead"],
+    "appliedDate": "2025-12-01",
+    "source": "LinkedIn",
+    "stage": "Technical Interview"
+  },
+  {
+    "id": "CAND-002",
+    "personalInfo": {
+      "firstName": "Marcus",
+      "lastName": "Chen",
+      "email": "marcus.chen@email.com",
+      "phone": "+1-415-555-0198",
+      "dateOfBirth": "1988-11-22",
+      "gender": "Male",
+      "nationality": "American",
+      "address": {
+        "street": "1200 Market Street",
+        "city": "San Francisco",
+        "state": "California",
+        "country": "USA",
+        "zipCode": "94103"
+      },
+      "linkedIn": "https://linkedin.com/in/marcuschen",
+      "portfolio": null
+    },
+    "professionalSummary": "DevOps engineer and cloud architect with 9 years of experience in building CI/CD pipelines and managing large-scale Kubernetes clusters.",
+    "currentStatus": "Actively Looking",
+    "expectedSalary": {
+      "amount": 185000,
+      "currency": "USD",
+      "period": "annual"
+    },
+    "noticePeriod": "2 weeks",
+    "skills": {
+      "primary": ["Kubernetes", "Terraform", "AWS", "CI/CD"],
+      "secondary": ["Ansible", "Prometheus", "Grafana", "Helm"],
+      "tools": ["Jenkins", "GitHub Actions", "ArgoCD", "Datadog"],
+      "languages": ["Python", "Bash", "Go", "YAML"]
+    },
+    "experience": [
+      {
+        "company": "CloudScale Systems",
+        "role": "Senior DevOps Engineer",
+        "department": "Infrastructure",
+        "type": "Full-time",
+        "startDate": "2020-01-15",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "San Francisco", "remote": true },
+        "responsibilities": [
+          "Managed 50+ microservices across 3 Kubernetes clusters",
+          "Architected multi-region disaster recovery solutions",
+          "Automated infrastructure provisioning using Terraform modules"
+        ],
+        "achievements": [
+          "Achieved 99.99% uptime across production services",
+          "Cut infrastructure costs by 35% through right-sizing and spot instances"
+        ]
+      },
+      {
+        "company": "DataFlow Corp",
+        "role": "DevOps Engineer",
+        "department": "Platform",
+        "type": "Full-time",
+        "startDate": "2016-03-01",
+        "endDate": "2019-12-31",
+        "current": false,
+        "location": { "city": "Seattle", "remote": false },
+        "responsibilities": [
+          "Built CI/CD pipelines for 20+ development teams",
+          "Migrated legacy infrastructure from on-premise to AWS"
+        ],
+        "achievements": [
+          "Reduced deployment time from 2 hours to 15 minutes"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Washington",
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "startYear": 2011,
+        "endYear": 2013,
+        "grade": { "value": 3.8, "scale": "GPA/4.0" }
+      },
+      {
+        "institution": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Electrical Engineering",
+        "startYear": 2006,
+        "endYear": 2010,
+        "grade": { "value": 3.6, "scale": "GPA/4.0" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Kubernetes Administrator (CKA)",
+        "issuer": "CNCF",
+        "dateIssued": "2022-07-20",
+        "expiryDate": "2025-07-20",
+        "credentialId": "CKA-2022-MC-9182"
+      },
+      {
+        "name": "AWS Certified DevOps Engineer – Professional",
+        "issuer": "Amazon Web Services",
+        "dateIssued": "2023-01-05",
+        "expiryDate": "2026-01-05",
+        "credentialId": "AWS-DOP-44321"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Zero-Downtime Migration Framework",
+        "description": "Open-source tool for blue-green deployments on Kubernetes",
+        "techStack": ["Go", "Kubernetes", "Helm"],
+        "url": "https://github.com/marcuschen/zd-migrate"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time", "Contract"],
+      "workMode": ["Remote"],
+      "preferredLocations": ["Remote", "San Francisco"],
+      "industries": ["Cloud Infrastructure", "SaaS"],
+      "willingToRelocate": false
+    },
+    "ratings": {
+      "technicalScreening": 9.0,
+      "communicationSkills": 7.5,
+      "cultureFit": 8.0,
+      "overallScore": 8.2
+    },
+    "tags": ["senior", "devops", "cloud-architect"],
+    "appliedDate": "2025-11-15",
+    "source": "Referral",
+    "stage": "Final Interview"
+  },
+  {
+    "id": "CAND-003",
+    "personalInfo": {
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "email": "priya.nair@email.com",
+      "phone": "+91-8765432109",
+      "dateOfBirth": "1996-07-03",
+      "gender": "Female",
+      "nationality": "Indian",
+      "address": {
+        "street": "15 Hiranandani Gardens",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "zipCode": "400076"
+      },
+      "linkedIn": "https://linkedin.com/in/priyanair",
+      "portfolio": "https://priyanair.design"
+    },
+    "professionalSummary": "UX/UI designer with 3 years of experience creating user-centered digital products for mobile and web platforms.",
+    "currentStatus": "Open to Opportunities",
+    "expectedSalary": {
+      "amount": 1500000,
+      "currency": "INR",
+      "period": "annual"
+    },
+    "noticePeriod": "60 days",
+    "skills": {
+      "primary": ["Figma", "User Research", "Wireframing", "Prototyping"],
+      "secondary": ["Adobe XD", "Sketch", "Usability Testing", "Design Systems"],
+      "tools": ["Figma", "Miro", "Notion", "Zeplin"],
+      "languages": ["HTML", "CSS", "JavaScript"]
+    },
+    "experience": [
+      {
+        "company": "PixelPerfect Studios",
+        "role": "UX Designer",
+        "department": "Design",
+        "type": "Full-time",
+        "startDate": "2022-09-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Mumbai", "remote": false },
+        "responsibilities": [
+          "Designed end-to-end user flows for a healthcare app with 500K+ users",
+          "Conducted user interviews and synthesized insights into actionable recommendations",
+          "Created and maintained a component-based design system"
+        ],
+        "achievements": [
+          "Improved user onboarding completion rate from 60% to 88%",
+          "Won internal design hackathon for innovative micro-interaction concepts"
+        ]
+      },
+      {
+        "company": "StartupHub",
+        "role": "Junior UI Designer",
+        "department": "Product",
+        "type": "Full-time",
+        "startDate": "2021-01-10",
+        "endDate": "2022-08-20",
+        "current": false,
+        "location": { "city": "Hyderabad", "remote": true },
+        "responsibilities": [
+          "Designed marketing landing pages and email templates",
+          "Assisted senior designers with mobile app wireframes"
+        ],
+        "achievements": [
+          "Redesigned checkout flow resulting in 15% increase in conversions"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "National Institute of Design, Ahmedabad",
+        "degree": "B.Des",
+        "field": "Interaction Design",
+        "startYear": 2014,
+        "endYear": 2018,
+        "grade": { "value": 8.2, "scale": "CGPA/10" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google UX Design Professional Certificate",
+        "issuer": "Google / Coursera",
+        "dateIssued": "2022-05-18",
+        "expiryDate": null,
+        "credentialId": "GUXD-PRN-8823"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Accessible E-Commerce Redesign",
+        "description": "Redesigned an e-commerce platform for WCAG 2.1 AA compliance",
+        "techStack": ["Figma", "HTML", "CSS", "ARIA"],
+        "url": "https://dribbble.com/priyanair/accessible-ecom"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time"],
+      "workMode": ["Hybrid", "On-site"],
+      "preferredLocations": ["Mumbai", "Bangalore"],
+      "industries": ["HealthTech", "E-Commerce"],
+      "willingToRelocate": true
+    },
+    "ratings": {
+      "technicalScreening": 7.5,
+      "communicationSkills": 9.5,
+      "cultureFit": 9.0,
+      "overallScore": 8.7
+    },
+    "tags": ["mid-level", "ux-designer", "design-systems"],
+    "appliedDate": "2026-01-10",
+    "source": "Company Website",
+    "stage": "Portfolio Review"
+  },
+  {
+    "id": "CAND-004",
+    "personalInfo": {
+      "firstName": "James",
+      "lastName": "O'Brien",
+      "email": "james.obrien@email.com",
+      "phone": "+44-7700-900123",
+      "dateOfBirth": "1985-02-28",
+      "gender": "Male",
+      "nationality": "British",
+      "address": {
+        "street": "88 Canary Wharf",
+        "city": "London",
+        "state": "England",
+        "country": "United Kingdom",
+        "zipCode": "E14 5AB"
+      },
+      "linkedIn": "https://linkedin.com/in/jamesobrien",
+      "portfolio": null
+    },
+    "professionalSummary": "Data engineer with 11 years of experience designing and optimizing ETL pipelines, data warehouses, and real-time streaming architectures.",
+    "currentStatus": "Employed - Not Looking",
+    "expectedSalary": {
+      "amount": 95000,
+      "currency": "GBP",
+      "period": "annual"
+    },
+    "noticePeriod": "90 days",
+    "skills": {
+      "primary": ["Apache Spark", "Snowflake", "Python", "Airflow"],
+      "secondary": ["Kafka", "dbt", "BigQuery", "Delta Lake"],
+      "tools": ["Databricks", "Airflow", "Great Expectations", "dbt Cloud"],
+      "languages": ["Python", "Scala", "SQL", "Java"]
+    },
+    "experience": [
+      {
+        "company": "FinData Analytics",
+        "role": "Lead Data Engineer",
+        "department": "Data Platform",
+        "type": "Full-time",
+        "startDate": "2019-04-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "London", "remote": false },
+        "responsibilities": [
+          "Designed a lakehouse architecture processing 5TB of data daily",
+          "Led a team of 8 data engineers across 3 time zones",
+          "Established data quality frameworks and SLAs for 200+ pipelines"
+        ],
+        "achievements": [
+          "Reduced data processing costs by 50% by migrating from on-premise Hadoop to Databricks",
+          "Implemented real-time fraud detection pipeline processing 100K events/sec"
+        ]
+      },
+      {
+        "company": "Barclays",
+        "role": "Senior Data Engineer",
+        "department": "Technology",
+        "type": "Full-time",
+        "startDate": "2015-06-15",
+        "endDate": "2019-03-28",
+        "current": false,
+        "location": { "city": "London", "remote": false },
+        "responsibilities": [
+          "Built ETL pipelines for regulatory reporting",
+          "Optimized SQL queries reducing report generation time by 70%"
+        ],
+        "achievements": [
+          "Received internal innovation award for automated data reconciliation tool"
+        ]
+      },
+      {
+        "company": "Accenture",
+        "role": "Data Analyst",
+        "department": "Consulting",
+        "type": "Full-time",
+        "startDate": "2013-01-10",
+        "endDate": "2015-06-01",
+        "current": false,
+        "location": { "city": "Manchester", "remote": false },
+        "responsibilities": [
+          "Analyzed large datasets for retail and banking clients",
+          "Created dashboards and reports using Tableau"
+        ],
+        "achievements": [
+          "Identified revenue leakage worth £2M for a retail client"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Imperial College London",
+        "degree": "M.Sc.",
+        "field": "Data Science",
+        "startYear": 2011,
+        "endYear": 2012,
+        "grade": { "value": "Distinction", "scale": "UK Classification" }
+      },
+      {
+        "institution": "University of Edinburgh",
+        "degree": "B.Sc.",
+        "field": "Mathematics",
+        "startYear": 2003,
+        "endYear": 2007,
+        "grade": { "value": "First Class Honours", "scale": "UK Classification" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Databricks Certified Data Engineer Professional",
+        "issuer": "Databricks",
+        "dateIssued": "2024-02-14",
+        "expiryDate": "2027-02-14",
+        "credentialId": "DBRX-DEP-55912"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Open-Source Data Quality Library",
+        "description": "Python library for automated data profiling and anomaly detection",
+        "techStack": ["Python", "Pandas", "Great Expectations"],
+        "url": "https://github.com/jamesobrien/dataquality-lib"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time"],
+      "workMode": ["Hybrid"],
+      "preferredLocations": ["London"],
+      "industries": ["FinTech", "Banking"],
+      "willingToRelocate": false
+    },
+    "ratings": {
+      "technicalScreening": 9.5,
+      "communicationSkills": 8.0,
+      "cultureFit": 7.5,
+      "overallScore": 8.3
+    },
+    "tags": ["senior", "data-engineer", "team-lead", "fintech"],
+    "appliedDate": "2026-02-20",
+    "source": "Recruiter",
+    "stage": "Offer Extended"
+  },
+  {
+    "id": "CAND-005",
+    "personalInfo": {
+      "firstName": "Sofia",
+      "lastName": "Martinez",
+      "email": "sofia.martinez@email.com",
+      "phone": "+1-512-555-0234",
+      "dateOfBirth": "1994-09-12",
+      "gender": "Female",
+      "nationality": "American",
+      "address": {
+        "street": "304 Congress Avenue",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "USA",
+        "zipCode": "78701"
+      },
+      "linkedIn": "https://linkedin.com/in/sofiamartinez",
+      "portfolio": "https://sofiamartinez.io"
+    },
+    "professionalSummary": "Machine learning engineer with 5 years of experience building and deploying NLP models and recommendation systems at scale.",
+    "currentStatus": "Actively Looking",
+    "expectedSalary": {
+      "amount": 165000,
+      "currency": "USD",
+      "period": "annual"
+    },
+    "noticePeriod": "2 weeks",
+    "skills": {
+      "primary": ["Python", "PyTorch", "TensorFlow", "NLP"],
+      "secondary": ["MLflow", "Hugging Face", "Scikit-learn", "LangChain"],
+      "tools": ["Jupyter", "MLflow", "Weights & Biases", "SageMaker"],
+      "languages": ["Python", "R", "SQL", "C++"]
+    },
+    "experience": [
+      {
+        "company": "AI Labs Inc.",
+        "role": "ML Engineer II",
+        "department": "AI Research",
+        "type": "Full-time",
+        "startDate": "2022-01-10",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Austin", "remote": true },
+        "responsibilities": [
+          "Developed and fine-tuned large language models for text summarization",
+          "Built end-to-end ML pipelines from data ingestion to model serving",
+          "Collaborated with product teams to define ML success metrics"
+        ],
+        "achievements": [
+          "Improved recommendation engine CTR by 22% using transformer-based models",
+          "Published a paper on efficient fine-tuning techniques at EMNLP 2024"
+        ]
+      },
+      {
+        "company": "RetailAI",
+        "role": "Data Scientist",
+        "department": "Analytics",
+        "type": "Full-time",
+        "startDate": "2019-07-01",
+        "endDate": "2021-12-31",
+        "current": false,
+        "location": { "city": "Dallas", "remote": false },
+        "responsibilities": [
+          "Built demand forecasting models for inventory optimization",
+          "Designed A/B testing frameworks for pricing experiments"
+        ],
+        "achievements": [
+          "Reduced overstock waste by 18% through improved forecasting"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Georgia Institute of Technology",
+        "degree": "M.S.",
+        "field": "Machine Learning",
+        "startYear": 2017,
+        "endYear": 2019,
+        "grade": { "value": 3.9, "scale": "GPA/4.0" }
+      },
+      {
+        "institution": "University of Texas at Austin",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "startYear": 2012,
+        "endYear": 2016,
+        "grade": { "value": 3.7, "scale": "GPA/4.0" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "TensorFlow Developer Certificate",
+        "issuer": "Google",
+        "dateIssued": "2023-09-01",
+        "expiryDate": "2026-09-01",
+        "credentialId": "TF-DEV-77234"
+      },
+      {
+        "name": "AWS Certified Machine Learning – Specialty",
+        "issuer": "Amazon Web Services",
+        "dateIssued": "2024-04-15",
+        "expiryDate": "2027-04-15",
+        "credentialId": "AWS-MLS-33421"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Multilingual Sentiment Analyzer",
+        "description": "Fine-tuned XLM-RoBERTa model supporting 12 languages for sentiment analysis",
+        "techStack": ["Python", "PyTorch", "Hugging Face", "FastAPI"],
+        "url": "https://github.com/sofiamartinez/multi-sentiment"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time"],
+      "workMode": ["Remote", "Hybrid"],
+      "preferredLocations": ["Austin", "Remote", "San Francisco"],
+      "industries": ["AI/ML", "HealthTech", "E-Commerce"],
+      "willingToRelocate": true
+    },
+    "ratings": {
+      "technicalScreening": 9.0,
+      "communicationSkills": 8.5,
+      "cultureFit": 8.5,
+      "overallScore": 8.7
+    },
+    "tags": ["mid-level", "ml-engineer", "nlp", "research"],
+    "appliedDate": "2026-01-05",
+    "source": "Job Board",
+    "stage": "Technical Interview"
+  },
+  {
+    "id": "CAND-006",
+    "personalInfo": {
+      "firstName": "Ravi",
+      "lastName": "Patel",
+      "email": "ravi.patel@email.com",
+      "phone": "+91-9988776655",
+      "dateOfBirth": "1999-12-01",
+      "gender": "Male",
+      "nationality": "Indian",
+      "address": {
+        "street": "7 Satellite Road",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "country": "India",
+        "zipCode": "380015"
+      },
+      "linkedIn": "https://linkedin.com/in/ravipatel",
+      "portfolio": "https://ravipatel.dev"
+    },
+    "professionalSummary": "Junior frontend developer with 1.5 years of experience, passionate about building accessible and performant web applications.",
+    "currentStatus": "Actively Looking",
+    "expectedSalary": {
+      "amount": 700000,
+      "currency": "INR",
+      "period": "annual"
+    },
+    "noticePeriod": "15 days",
+    "skills": {
+      "primary": ["React", "JavaScript", "HTML", "CSS"],
+      "secondary": ["Next.js", "Tailwind CSS", "Redux", "Jest"],
+      "tools": ["VS Code", "Git", "Chrome DevTools", "Storybook"],
+      "languages": ["JavaScript", "TypeScript", "HTML", "CSS"]
+    },
+    "experience": [
+      {
+        "company": "CodeCraft Technologies",
+        "role": "Junior Frontend Developer",
+        "department": "Engineering",
+        "type": "Full-time",
+        "startDate": "2024-06-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Ahmedabad", "remote": false },
+        "responsibilities": [
+          "Developed responsive UI components using React and Tailwind CSS",
+          "Wrote unit tests using Jest and React Testing Library",
+          "Participated in agile ceremonies and sprint planning"
+        ],
+        "achievements": [
+          "Built an internal dashboard that reduced manual reporting by 5 hours/week"
+        ]
+      },
+      {
+        "company": "FreelanceHub",
+        "role": "Frontend Developer",
+        "department": null,
+        "type": "Freelance",
+        "startDate": "2023-09-01",
+        "endDate": "2024-05-15",
+        "current": false,
+        "location": { "city": "Remote", "remote": true },
+        "responsibilities": [
+          "Built landing pages and portfolio websites for small businesses",
+          "Converted Figma designs to pixel-perfect responsive pages"
+        ],
+        "achievements": [
+          "Completed 12 projects with 5-star client ratings"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Gujarat Technological University",
+        "degree": "B.E.",
+        "field": "Information Technology",
+        "startYear": 2017,
+        "endYear": 2021,
+        "grade": { "value": 7.8, "scale": "CGPA/10" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Meta Front-End Developer Professional Certificate",
+        "issuer": "Meta / Coursera",
+        "dateIssued": "2023-08-10",
+        "expiryDate": null,
+        "credentialId": "META-FED-12093"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Budget Tracker PWA",
+        "description": "Progressive web app for personal finance tracking with offline support",
+        "techStack": ["React", "IndexedDB", "Service Workers", "Chart.js"],
+        "url": "https://github.com/ravipatel/budget-tracker"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time", "Internship"],
+      "workMode": ["On-site", "Hybrid"],
+      "preferredLocations": ["Ahmedabad", "Bangalore", "Pune"],
+      "industries": ["EdTech", "SaaS", "Startups"],
+      "willingToRelocate": true
+    },
+    "ratings": {
+      "technicalScreening": 6.5,
+      "communicationSkills": 8.0,
+      "cultureFit": 9.0,
+      "overallScore": 7.8
+    },
+    "tags": ["junior", "frontend", "react"],
+    "appliedDate": "2026-02-28",
+    "source": "Campus Placement",
+    "stage": "Screening"
+  },
+  {
+    "id": "CAND-007",
+    "personalInfo": {
+      "firstName": "Elena",
+      "lastName": "Volkov",
+      "email": "elena.volkov@email.com",
+      "phone": "+49-170-5551234",
+      "dateOfBirth": "1990-06-18",
+      "gender": "Female",
+      "nationality": "German",
+      "address": {
+        "street": "Friedrichstraße 112",
+        "city": "Berlin",
+        "state": "Berlin",
+        "country": "Germany",
+        "zipCode": "10117"
+      },
+      "linkedIn": "https://linkedin.com/in/elenavolkov",
+      "portfolio": null
+    },
+    "professionalSummary": "Backend engineer with 7 years of experience specializing in distributed systems, event-driven architecture, and high-throughput APIs.",
+    "currentStatus": "Open to Opportunities",
+    "expectedSalary": {
+      "amount": 85000,
+      "currency": "EUR",
+      "period": "annual"
+    },
+    "noticePeriod": "3 months",
+    "skills": {
+      "primary": ["Java", "Spring Boot", "Kafka", "Microservices"],
+      "secondary": ["PostgreSQL", "Redis", "gRPC", "Elasticsearch"],
+      "tools": ["IntelliJ IDEA", "Git", "Docker", "Confluence"],
+      "languages": ["Java", "Kotlin", "Go", "SQL"]
+    },
+    "experience": [
+      {
+        "company": "Zalando SE",
+        "role": "Senior Backend Engineer",
+        "department": "Logistics Platform",
+        "type": "Full-time",
+        "startDate": "2021-03-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Berlin", "remote": false },
+        "responsibilities": [
+          "Designed event-driven order fulfillment system handling 500K orders/day",
+          "Implemented distributed tracing and observability using OpenTelemetry",
+          "Conducted architecture reviews for cross-team initiatives"
+        ],
+        "achievements": [
+          "Reduced order processing latency by 60% through async pipeline redesign",
+          "Onboarded and mentored 4 new engineers"
+        ]
+      },
+      {
+        "company": "SAP",
+        "role": "Software Developer",
+        "department": "Cloud Platform",
+        "type": "Full-time",
+        "startDate": "2017-09-01",
+        "endDate": "2021-02-15",
+        "current": false,
+        "location": { "city": "Walldorf", "remote": false },
+        "responsibilities": [
+          "Developed RESTful APIs for enterprise resource planning modules",
+          "Migrated monolithic services to microservices architecture"
+        ],
+        "achievements": [
+          "Patent filed for an intelligent API rate-limiting algorithm"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Technical University of Munich",
+        "degree": "M.Sc.",
+        "field": "Informatics",
+        "startYear": 2012,
+        "endYear": 2014,
+        "grade": { "value": 1.3, "scale": "German Grade (1.0 best)" }
+      },
+      {
+        "institution": "Humboldt University of Berlin",
+        "degree": "B.Sc.",
+        "field": "Computer Science",
+        "startYear": 2008,
+        "endYear": 2012,
+        "grade": { "value": 1.7, "scale": "German Grade (1.0 best)" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Oracle Certified Professional, Java SE 17 Developer",
+        "issuer": "Oracle",
+        "dateIssued": "2023-11-20",
+        "expiryDate": null,
+        "credentialId": "OCP-JAVA17-88431"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Event Sourcing Starter Kit",
+        "description": "Spring Boot starter for building event-sourced microservices with Kafka",
+        "techStack": ["Java", "Spring Boot", "Kafka", "PostgreSQL"],
+        "url": "https://github.com/elenavolkov/event-sourcing-kit"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time"],
+      "workMode": ["Hybrid", "Remote"],
+      "preferredLocations": ["Berlin", "Munich", "Remote"],
+      "industries": ["E-Commerce", "FinTech", "Enterprise SaaS"],
+      "willingToRelocate": false
+    },
+    "ratings": {
+      "technicalScreening": 9.0,
+      "communicationSkills": 8.0,
+      "cultureFit": 8.5,
+      "overallScore": 8.5
+    },
+    "tags": ["senior", "backend", "distributed-systems", "java"],
+    "appliedDate": "2026-01-22",
+    "source": "LinkedIn",
+    "stage": "Technical Interview"
+  },
+  {
+    "id": "CAND-008",
+    "personalInfo": {
+      "firstName": "Tariq",
+      "lastName": "Hassan",
+      "email": "tariq.hassan@email.com",
+      "phone": "+971-50-555-6789",
+      "dateOfBirth": "1991-03-25",
+      "gender": "Male",
+      "nationality": "Emirati",
+      "address": {
+        "street": "Tower 3, Business Bay",
+        "city": "Dubai",
+        "state": "Dubai",
+        "country": "UAE",
+        "zipCode": "00000"
+      },
+      "linkedIn": "https://linkedin.com/in/tariqhassan",
+      "portfolio": null
+    },
+    "professionalSummary": "Product manager with 8 years of experience leading cross-functional teams to deliver B2B SaaS products from ideation to launch.",
+    "currentStatus": "Open to Opportunities",
+    "expectedSalary": {
+      "amount": 45000,
+      "currency": "AED",
+      "period": "monthly"
+    },
+    "noticePeriod": "30 days",
+    "skills": {
+      "primary": ["Product Strategy", "Roadmapping", "Agile/Scrum", "Stakeholder Management"],
+      "secondary": ["SQL", "Data Analysis", "A/B Testing", "User Story Mapping"],
+      "tools": ["Jira", "Confluence", "Amplitude", "Mixpanel"],
+      "languages": ["SQL", "Python"]
+    },
+    "experience": [
+      {
+        "company": "Careem (Uber)",
+        "role": "Senior Product Manager",
+        "department": "Super App",
+        "type": "Full-time",
+        "startDate": "2021-08-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Dubai", "remote": false },
+        "responsibilities": [
+          "Owned the payments and wallet vertical serving 10M+ users across MENA",
+          "Defined product vision, strategy, and quarterly OKRs",
+          "Collaborated with engineering, design, and data science teams of 25+ people"
+        ],
+        "achievements": [
+          "Grew wallet transaction volume by 3x in 18 months",
+          "Launched Buy Now Pay Later feature generating $5M ARR in first year"
+        ]
+      },
+      {
+        "company": "Souq.com",
+        "role": "Product Manager",
+        "department": "Marketplace",
+        "type": "Full-time",
+        "startDate": "2018-01-15",
+        "endDate": "2021-07-15",
+        "current": false,
+        "location": { "city": "Dubai", "remote": false },
+        "responsibilities": [
+          "Managed seller onboarding and catalog management features",
+          "Led cross-functional discovery sprints with design and engineering"
+        ],
+        "achievements": [
+          "Reduced seller onboarding time from 7 days to 24 hours",
+          "Increased seller retention by 30% through improved tooling"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "London Business School",
+        "degree": "MBA",
+        "field": "Business Administration",
+        "startYear": 2015,
+        "endYear": 2017,
+        "grade": { "value": "Distinction", "scale": "UK Classification" }
+      },
+      {
+        "institution": "American University of Sharjah",
+        "degree": "B.S.",
+        "field": "Industrial Engineering",
+        "startYear": 2009,
+        "endYear": 2013,
+        "grade": { "value": 3.6, "scale": "GPA/4.0" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Scrum Product Owner (CSPO)",
+        "issuer": "Scrum Alliance",
+        "dateIssued": "2020-06-15",
+        "expiryDate": "2026-06-15",
+        "credentialId": "CSPO-209831"
+      },
+      {
+        "name": "Product-Led Growth Certificate",
+        "issuer": "Reforge",
+        "dateIssued": "2023-12-01",
+        "expiryDate": null,
+        "credentialId": "PLG-REFORGE-4421"
+      }
+    ],
+    "projects": [
+      {
+        "title": "MENA FinTech Market Analysis",
+        "description": "Published research report on digital payments landscape in Middle East and North Africa",
+        "techStack": ["Research", "Data Analysis", "Tableau"],
+        "url": null
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time"],
+      "workMode": ["On-site", "Hybrid"],
+      "preferredLocations": ["Dubai", "Abu Dhabi", "Riyadh"],
+      "industries": ["FinTech", "Super Apps", "Marketplace"],
+      "willingToRelocate": true
+    },
+    "ratings": {
+      "technicalScreening": 7.0,
+      "communicationSkills": 9.5,
+      "cultureFit": 9.0,
+      "overallScore": 8.5
+    },
+    "tags": ["senior", "product-manager", "fintech", "b2b-saas"],
+    "appliedDate": "2026-02-05",
+    "source": "Referral",
+    "stage": "Hiring Manager Interview"
+  },
+  {
+    "id": "CAND-009",
+    "personalInfo": {
+      "firstName": "Yuki",
+      "lastName": "Tanaka",
+      "email": "yuki.tanaka@email.com",
+      "phone": "+81-90-5555-1234",
+      "dateOfBirth": "1993-01-09",
+      "gender": "Non-binary",
+      "nationality": "Japanese",
+      "address": {
+        "street": "2-5-1 Shibuya",
+        "city": "Tokyo",
+        "state": "Tokyo",
+        "country": "Japan",
+        "zipCode": "150-0002"
+      },
+      "linkedIn": "https://linkedin.com/in/yukitanaka",
+      "portfolio": "https://yukitanaka.dev"
+    },
+    "professionalSummary": "Mobile developer with 5 years of experience building cross-platform applications using React Native and native iOS/Android development.",
+    "currentStatus": "Open to Opportunities",
+    "expectedSalary": {
+      "amount": 10000000,
+      "currency": "JPY",
+      "period": "annual"
+    },
+    "noticePeriod": "30 days",
+    "skills": {
+      "primary": ["React Native", "Swift", "Kotlin", "TypeScript"],
+      "secondary": ["Firebase", "GraphQL", "CI/CD for Mobile", "App Store Optimization"],
+      "tools": ["Xcode", "Android Studio", "Fastlane", "Detox"],
+      "languages": ["TypeScript", "Swift", "Kotlin", "Dart"]
+    },
+    "experience": [
+      {
+        "company": "Line Corporation",
+        "role": "Senior Mobile Engineer",
+        "department": "Messaging Platform",
+        "type": "Full-time",
+        "startDate": "2022-04-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Tokyo", "remote": false },
+        "responsibilities": [
+          "Led React Native module development for LINE's messaging features",
+          "Optimized app performance achieving 60fps smooth scrolling on mid-range devices",
+          "Implemented end-to-end encryption for the file sharing feature"
+        ],
+        "achievements": [
+          "Reduced app crash rate from 1.2% to 0.1%",
+          "Shipped a feature used by 50M+ monthly active users"
+        ]
+      },
+      {
+        "company": "Mercari",
+        "role": "Mobile Developer",
+        "department": "App Platform",
+        "type": "Full-time",
+        "startDate": "2019-10-01",
+        "endDate": "2022-03-15",
+        "current": false,
+        "location": { "city": "Tokyo", "remote": false },
+        "responsibilities": [
+          "Built cross-platform features for the marketplace app using React Native",
+          "Integrated native camera and image processing modules"
+        ],
+        "achievements": [
+          "Implemented image compression reducing upload time by 40%"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Tokyo",
+        "degree": "B.Eng.",
+        "field": "Information Science",
+        "startYear": 2011,
+        "endYear": 2015,
+        "grade": { "value": "A", "scale": "Letter Grade" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google Associate Android Developer",
+        "issuer": "Google",
+        "dateIssued": "2021-11-10",
+        "expiryDate": "2024-11-10",
+        "credentialId": "GAD-7782"
+      }
+    ],
+    "projects": [
+      {
+        "title": "AR Navigation App",
+        "description": "Augmented reality indoor navigation app for large commercial buildings",
+        "techStack": ["React Native", "ARKit", "ARCore", "Three.js"],
+        "url": "https://github.com/yukitanaka/ar-nav"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time", "Contract"],
+      "workMode": ["Hybrid", "Remote"],
+      "preferredLocations": ["Tokyo", "Remote"],
+      "industries": ["Social Media", "Marketplace", "Gaming"],
+      "willingToRelocate": false
+    },
+    "ratings": {
+      "technicalScreening": 8.5,
+      "communicationSkills": 7.0,
+      "cultureFit": 8.0,
+      "overallScore": 7.8
+    },
+    "tags": ["senior", "mobile", "react-native", "cross-platform"],
+    "appliedDate": "2026-03-01",
+    "source": "LinkedIn",
+    "stage": "Screening"
+  },
+  {
+    "id": "CAND-010",
+    "personalInfo": {
+      "firstName": "Amara",
+      "lastName": "Okafor",
+      "email": "amara.okafor@email.com",
+      "phone": "+234-801-555-6789",
+      "dateOfBirth": "1997-05-20",
+      "gender": "Female",
+      "nationality": "Nigerian",
+      "address": {
+        "street": "12 Victoria Island",
+        "city": "Lagos",
+        "state": "Lagos",
+        "country": "Nigeria",
+        "zipCode": "101241"
+      },
+      "linkedIn": "https://linkedin.com/in/amaraokafor",
+      "portfolio": "https://amaraokafor.com"
+    },
+    "professionalSummary": "Cybersecurity analyst with 4 years of experience in threat detection, incident response, and security architecture for cloud-native applications.",
+    "currentStatus": "Actively Looking",
+    "expectedSalary": {
+      "amount": 80000,
+      "currency": "USD",
+      "period": "annual"
+    },
+    "noticePeriod": "30 days",
+    "skills": {
+      "primary": ["Threat Detection", "Incident Response", "SIEM", "Cloud Security"],
+      "secondary": ["Penetration Testing", "SOC Operations", "Zero Trust Architecture", "IAM"],
+      "tools": ["Splunk", "CrowdStrike", "Burp Suite", "Wireshark"],
+      "languages": ["Python", "Bash", "PowerShell", "SQL"]
+    },
+    "experience": [
+      {
+        "company": "Flutterwave",
+        "role": "Senior Security Analyst",
+        "department": "Information Security",
+        "type": "Full-time",
+        "startDate": "2023-02-01",
+        "endDate": null,
+        "current": true,
+        "location": { "city": "Lagos", "remote": true },
+        "responsibilities": [
+          "Led threat hunting operations across cloud infrastructure (AWS & GCP)",
+          "Designed and implemented security monitoring dashboards in Splunk",
+          "Conducted security assessments for PCI-DSS compliance"
+        ],
+        "achievements": [
+          "Detected and contained a sophisticated phishing campaign within 2 hours",
+          "Built an automated threat intelligence pipeline reducing MTTR by 45%"
+        ]
+      },
+      {
+        "company": "Andela",
+        "role": "Security Engineer",
+        "department": "Platform Security",
+        "type": "Full-time",
+        "startDate": "2021-06-01",
+        "endDate": "2023-01-15",
+        "current": false,
+        "location": { "city": "Lagos", "remote": true },
+        "responsibilities": [
+          "Implemented application security scanning in CI/CD pipelines",
+          "Performed vulnerability assessments and penetration tests"
+        ],
+        "achievements": [
+          "Reduced critical vulnerabilities by 70% in 6 months through shift-left security"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Lagos",
+        "degree": "B.Sc.",
+        "field": "Computer Science",
+        "startYear": 2015,
+        "endYear": 2019,
+        "grade": { "value": "First Class", "scale": "Nigerian Classification" }
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Information Systems Security Professional (CISSP)",
+        "issuer": "ISC²",
+        "dateIssued": "2024-01-20",
+        "expiryDate": "2027-01-20",
+        "credentialId": "CISSP-667823"
+      },
+      {
+        "name": "AWS Certified Security – Specialty",
+        "issuer": "Amazon Web Services",
+        "dateIssued": "2023-06-10",
+        "expiryDate": "2026-06-10",
+        "credentialId": "AWS-SEC-55231"
+      },
+      {
+        "name": "CompTIA Security+",
+        "issuer": "CompTIA",
+        "dateIssued": "2021-03-15",
+        "expiryDate": "2024-03-15",
+        "credentialId": "SECPLUS-221094"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Cloud Security Posture Scanner",
+        "description": "Open-source tool that scans AWS accounts for misconfigurations and compliance violations",
+        "techStack": ["Python", "Boto3", "AWS Config", "Terraform"],
+        "url": "https://github.com/amaraokafor/cloud-sec-scanner"
+      }
+    ],
+    "preferences": {
+      "jobType": ["Full-time", "Contract"],
+      "workMode": ["Remote"],
+      "preferredLocations": ["Remote", "Lagos", "London"],
+      "industries": ["FinTech", "Cybersecurity", "Cloud Infrastructure"],
+      "willingToRelocate": true
+    },
+    "ratings": {
+      "technicalScreening": 8.5,
+      "communicationSkills": 9.0,
+      "cultureFit": 8.5,
+      "overallScore": 8.7
+    },
+    "tags": ["mid-level", "cybersecurity", "cloud-security", "incident-response"],
+    "appliedDate": "2026-03-10",
+    "source": "Job Board",
+    "stage": "Technical Interview"
+  }
+]
